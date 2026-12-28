@@ -16,6 +16,14 @@ Produce a one-page report: how the site is doing, what is behind it, and the fiv
 5. **Sitemaps.** Run `list_sitemaps`: errors, warnings, last download, number of URLs.
 6. **Google updates.** If step 1 found a break, check which updates were running on that date.
 
+## Large sites
+
+A tool reply holds about 60,000 characters, so on a large site the list of pages can be cut. The totals in the reply still cover the whole site.
+
+1. `TRUNCATED` with advice to raise `limit` or continue from `startRow`: do that once.
+2. "Output size limit reached", or rows are still missing: work by section. Take the sections from the page addresses, usually the first folder such as `/blog/` or `/products/`. Repeat the call for each main section with a filter on `page` (`contains`), largest sections first.
+3. Say in the answer that the site was checked by section, which sections you covered, and which you did not. Never present a cut list as the whole site.
+
 ## Decide the headline
 
 If there was a lasting break in the last 16 weeks, it is the headline and the first priority, with its date. Mention season only for the part that the year-earlier comparison supports. If there was no break, the headline is the direction of the last 28 days.

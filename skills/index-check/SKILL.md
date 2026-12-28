@@ -26,6 +26,14 @@ Tell the user how you chose.
 3. Run `list_sitemaps`, and list the child sitemaps if it is an index: errors, warnings, last download, URL counts.
 4. If pages are indexed but the user says they are gone, run `compare_periods` by `page` for the last 28 days against the previous 28. An indexed page that lost positions looks missing to its owner, and the fix is different.
 
+## Large sites
+
+A tool reply holds about 60,000 characters, so on a large site the list of pages can be cut. The totals in the reply still cover the whole site.
+
+1. `TRUNCATED` with advice to raise `limit` or continue from `startRow`: do that once.
+2. "Output size limit reached", or rows are still missing: work by section. Take the sections from the page addresses, usually the first folder such as `/blog/` or `/products/`. Repeat the call for each main section with a filter on `page` (`contains`), largest sections first.
+3. Say in the answer that the site was checked by section, which sections you covered, and which you did not. Never present a cut list as the whole site.
+
 ## Reasons and fixes
 
 | Google says | What it means | Fix |
