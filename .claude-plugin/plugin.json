@@ -2,10 +2,28 @@
   "name": "plugbeam-search-console",
   "displayName": "Google Search Console SEO by Plugbeam",
   "version": "1.0.0",
-  "description": "Ask Claude why your Google traffic dropped, what to fix first, which pages are close to page one, whether your pages are indexed, and how you show up in Google's AI answers. Five guided SEO workflows on top of a read-only Google Search Console connector.",
+  "description": "Ask Claude why your Google traffic dropped, what to fix first, which pages are close to page one, whether your pages are indexed, and how you show up in Google's AI answers. Five guided SEO workflows on top of a read-only Google Search Console (GSC) connector.",
   "author": {
     "name": "Plugbeam",
     "url": "https://plugbeam.com"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "homepage": "https://plugbeam.com",
+  "repository": "https://github.com/plugbeam/search-console-plugin",
+  "documentationUrl": "https://plugbeam.com/docs/search-console/",
+  "supportUrl": "https://plugbeam.com",
+  "termsOfServiceUrl": "https://plugbeam.com/terms/",
+  "privacyPolicyUrl": "https://plugbeam.com/privacy/",
+  "keywords": [
+    "seo",
+    "google search console",
+    "gsc",
+    "search console",
+    "seo audit",
+    "traffic drop",
+    "ai overviews",
+    "ai mode",
+    "indexing",
+    "rankings"
+  ]
 }
