@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "google-search-console": {
+    "plugbeam-google-search-console": {
       "type": "http",
       "url": "https://gsc.plugbeam.com/mcp"
     }

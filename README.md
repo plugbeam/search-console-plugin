@@ -24,7 +24,7 @@ Claude answers in the language you write in.
 ## Set up
 
 1. Install the plugin.
-2. Connect the bundled **google-search-console** connector. On claude.ai and in Cowork, open the plugin's page and connect it under **Connectors**. In Claude Code, run `/mcp` and choose the server.
+2. Connect the bundled **plugbeam-google-search-console** connector. On claude.ai and in Cowork, open the plugin's page and connect it under **Connectors**. In Claude Code, run `/mcp` and choose the server.
 3. Sign in with a Google account that has access to your site in Google Search Console, and keep the Search Console checkbox ticked on Google's consent screen.
 
 Your site has to be added to and verified in [Google Search Console](https://search.google.com/search-console) first.
